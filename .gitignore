@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+.env
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime Media & Model Caches
+storage/evidence/*.jpg
+storage/known_persons/*.jpg
+storage/recordings/*.mp4
+models/ultralytics_cfg/
+!storage/samples/*
